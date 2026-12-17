@@ -274,7 +274,13 @@ requirements.
 
 BeatAPI-authored documentation is licensed under [CC BY 4.0](./LICENSE.md), and
 validation code is licensed under the MIT terms in the same file. Third-party
-prompts, media, names, and source posts retain their original rights.`;
+prompts, media, names, and source posts retain their original rights.
+
+## Next-Gen Watchlist: Claude Opus 5.6
+
+- **Interactive Web Gallery:** [BeatAPI Claude Opus 5.6 Prompts](https://beatapi.io/claude-opus-5-6-prompts) — visual showcases & community sightings tracker
+- **Open-Source Video & Code Repo:** [BeatAPI/awesome-opus-5-6-videos](https://github.com/BeatAPI/awesome-opus-5-6-videos) — pure Claude Opus 5.6 WebGPU, Three.js & SVG demos
+- **API Starter Kit:** [BeatAPI/claude-opus-5-6-api](https://github.com/BeatAPI/claude-opus-5-6-api) — Python, Node.js, TypeScript & cURL ready for Day-1 swap`;
 
 const markerPattern = new RegExp(
   `${startMarker}[\\s\\S]*$`,
