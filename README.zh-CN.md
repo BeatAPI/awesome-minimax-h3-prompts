@@ -100,3 +100,10 @@ MIT 条款。第三方 Prompt、媒体、姓名与来源帖子仍归原权利人
 - **官网交互式画廊：** [BeatAPI Claude Opus 5.6 Prompts](https://beatapi.io/claude-opus-5-6-prompts) — 可视化案例与社区线索追踪
 - **开源视频与代码画廊：** [BeatAPI/awesome-opus-5-6-videos](https://github.com/BeatAPI/awesome-opus-5-6-videos) — 纯 Claude Opus 5.6 WebGPU、Three.js 与 SVG 演示
 - **API 开发起步包：** [BeatAPI/claude-opus-5-6-api](https://github.com/BeatAPI/claude-opus-5-6-api) — Python / Node.js / TypeScript / cURL 开箱即用
+
+## 现已上线 BeatAPI：Muse Video 2（$0.01/秒）与 Muse Image 2（$0.008/张）
+
+- **Muse Video 2 API 文档（$0.01/秒 · 对比 Meta 官价省 87.5%）：** [docs.beatapi.io/api-reference/video-api/muse-video-2](https://docs.beatapi.io/api-reference/video-api/muse-video-2) — 4–30 秒 720p 原生同步音频，支持 1–10 张 `reference_images`
+- **Muse Image 2 API 文档（$0.008/张 全画幅同价）：** [docs.beatapi.io/api-reference/image-api/muse-image-2](https://docs.beatapi.io/api-reference/image-api/muse-image-2) — 高清生图与多轮 `images` 精准编辑
+- **开源画廊与 API 起步包：** [BeatAPI/awesome-muse-video-2-prompts](https://github.com/BeatAPI/awesome-muse-video-2-prompts) · [BeatAPI/muse-video-2-api](https://github.com/BeatAPI/muse-video-2-api)
+- **ComfyUI 自定义节点：** [BeatAPI/comfyui-muse-video-2](https://github.com/BeatAPI/comfyui-muse-video-2) — Muse Image 2 -> Muse Video 2 多图参考链路
