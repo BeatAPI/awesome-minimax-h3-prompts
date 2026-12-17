@@ -107,3 +107,10 @@ MIT 条款。第三方 Prompt、媒体、姓名与来源帖子仍归原权利人
 - **Muse Image 2 API 文档（$0.008/张 全画幅同价）：** [docs.beatapi.io/api-reference/image-api/muse-image-2](https://docs.beatapi.io/api-reference/image-api/muse-image-2) — 高清生图与多轮 `images` 精准编辑
 - **开源画廊与 API 起步包：** [BeatAPI/awesome-muse-video-2-prompts](https://github.com/BeatAPI/awesome-muse-video-2-prompts) · [BeatAPI/muse-video-2-api](https://github.com/BeatAPI/muse-video-2-api)
 - **ComfyUI 自定义节点：** [BeatAPI/comfyui-muse-video-2](https://github.com/BeatAPI/comfyui-muse-video-2) — Muse Image 2 -> Muse Video 2 多图参考链路
+
+## 即将上线 BeatAPI：Seedance 2.6 与 Seedance 2.6 Flash
+
+- **官方 API 页面：** [BeatAPI Seedance 2.6 API](https://beatapi.io/seedance-2.6-api) — 2026-12-16 火山引擎 FORCE 正式官宣（最高 45 秒与 70 路参考，官方 API 即将上线）
+- **提示词画廊与现网基线：** [BeatAPI/awesome-seedance-2-6-prompts](https://github.com/BeatAPI/awesome-seedance-2-6-prompts) — Seedance 2.6 实测案例 + Seedance 2.5 / HappyWan 现网基线
+- **API 起步包与 PyPI CLI：** [BeatAPI/seedance-2-6-api](https://github.com/BeatAPI/seedance-2-6-api) — Day-1 探测工具（`beatapi-seedance-2-6`）与 Python / Node.js / TypeScript / cURL 示例
+- **MCP 服务器与 n8n 节点：** [BeatAPI/seedance-2-6-mcp](https://github.com/BeatAPI/seedance-2-6-mcp) · [BeatAPI/n8n-nodes-seedance-2-6](https://github.com/BeatAPI/n8n-nodes-seedance-2-6)
