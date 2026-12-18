@@ -330,9 +330,9 @@ MIT 条款。第三方 Prompt、媒体、姓名与来源帖子仍归原权利人
 - **开源画廊与 API 起步包：** [BeatAPI/awesome-muse-video-2-prompts](https://github.com/BeatAPI/awesome-muse-video-2-prompts) · [BeatAPI/muse-video-2-api](https://github.com/BeatAPI/muse-video-2-api)
 - **ComfyUI 自定义节点：** [BeatAPI/comfyui-muse-video-2](https://github.com/BeatAPI/comfyui-muse-video-2) — Muse Image 2 -> Muse Video 2 多图参考链路
 
-## 即将上线 BeatAPI：Seedance 2.6 与 Seedance 2.6 Flash
+## BeatAPI 已上线：Seedance 2.6 与 Seedance 2.6 Flash
 
-- **官方 API 页面：** [BeatAPI Seedance 2.6 API](https://beatapi.io/seedance-2.6-api) — BytePlus ModelArk 官方规格已确认（Flagship：4–30s、720p/1080p/原生 4K、最多 50 路参考、新增 Video Edit & Extend；Flash：4–30s、720p/1080p、最多 20 路参考；BeatAPI 网关即将上线）
+- **官方 API 页面：** [BeatAPI Seedance 2.6 API](https://beatapi.io/seedance-2.6-api) — BytePlus ModelArk 官方规格已确认（Flagship：4–30s、720p/1080p/原生 4K、最多 50 路参考、新增 Video Edit & Extend；Flash：4–30s、720p/1080p、最多 20 路参考；现已上线 LIVE now（限时 8 折，较官方挂牌价省 20%）· [接口文档](https://docs.beatapi.io/api-reference/video-api/seedance-2-6)）
 - **提示词画廊与现网基线：** [BeatAPI/awesome-seedance-2-6-prompts](https://github.com/BeatAPI/awesome-seedance-2-6-prompts) — Seedance 2.6 实测案例 + Seedance 2.5 / HappyWan 现网基线
 - **API 起步包与 PyPI CLI：** [BeatAPI/seedance-2-6-api](https://github.com/BeatAPI/seedance-2-6-api) — Day-1 探测工具（`beatapi-seedance-2-6`）与 Python / Node.js / TypeScript / cURL 示例
 - **MCP 服务器与 n8n 节点：** [BeatAPI/seedance-2-6-mcp](https://github.com/BeatAPI/seedance-2-6-mcp) · [BeatAPI/n8n-nodes-seedance-2-6](https://github.com/BeatAPI/n8n-nodes-seedance-2-6)
