@@ -13,7 +13,8 @@ Curated MiniMax H3 video prompts with WebM examples and creator attribution, by 
 **[Pricing](https://beatapi.io/pricing?utm_source=github&utm_medium=readme&utm_campaign=awesome-minimax-h3-prompts)** ·
 **[API Docs](https://docs.beatapi.io/quick-guide?utm_source=github&utm_medium=readme&utm_campaign=awesome-minimax-h3-prompts)** ·
 **[简体中文](./README.zh-CN.md)** ·
-**[Browse all 550 prompts](./prompts/README.md)**
+**[Browse all 550 prompts](./prompts/README.md)** ·
+**[RapidAPI](https://rapidapi.com/kh844257437/api/minimax-h3-api-ai-text-image-to-video-generator-1080p)**
 
 ## Featured Gallery (30 of 550)
 
@@ -246,6 +247,12 @@ Official BeatAPI API integrations: [beatapi-examples](https://github.com/BeatAPI
 Use the [prompt submission form](https://github.com/BeatAPI/awesome-minimax-h3-prompts/issues/new?template=prompt.yml)
 or read [CONTRIBUTING.md](./CONTRIBUTING.md) for source, rights, and acceptance
 requirements.
+
+## Also Available On
+
+[![Try on RapidAPI](https://img.shields.io/badge/Try%20on-RapidAPI-0055DA?style=flat-square)](https://rapidapi.com/kh844257437/api/minimax-h3-api-ai-text-image-to-video-generator-1080p)
+
+- **RapidAPI Hub:** [MiniMax H3 API on RapidAPI](https://rapidapi.com/kh844257437/api/minimax-h3-api-ai-text-image-to-video-generator-1080p) — official BeatAPI access channel on RapidAPI Hub
 
 ## License
 
