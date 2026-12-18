@@ -102,11 +102,69 @@ const chineseReadme = await readFile(
   'utf8'
 );
 const featuredCount = 30;
-assert.equal(
-  (readme.match(/^### \d+\./gm) ?? []).length,
-  Math.min(featuredCount, catalog.prompts.length),
-  'README should display a bounded featured gallery'
+const expectedFeatured = Math.min(featuredCount, catalog.prompts.length);
+
+// Verify clickable hero & primary BeatAPI links
+assert.match(
+  readme,
+  /<a href="https:\/\/beatapi\.io\/minimax-h3-prompts[^"]*">\s*<img src="\.\/assets\/readme-hero\.webp"[^>]*\/>\s*<\/a>/,
+  'README hero banner must link to https://beatapi.io/minimax-h3-prompts'
 );
+assert.ok(
+  readme.includes('https://beatapi.io/minimax-h3-prompts'),
+  'README must link to https://beatapi.io/minimax-h3-prompts'
+);
+assert.ok(
+  readme.includes('https://beatapi.io/minimax-h3-api'),
+  'README must link to https://beatapi.io/minimax-h3-api'
+);
+assert.match(
+  chineseReadme,
+  /<a href="https:\/\/beatapi\.io\/zh\/minimax-h3-prompts[^"]*">\s*<img src="\.\/assets\/readme-hero\.webp"[^>]*\/>\s*<\/a>/,
+  'Chinese README hero banner must link to https://beatapi.io/zh/minimax-h3-prompts'
+);
+assert.ok(
+  chineseReadme.includes('https://beatapi.io/zh/minimax-h3-prompts'),
+  'Chinese README must link to https://beatapi.io/zh/minimax-h3-prompts'
+);
+assert.ok(
+  chineseReadme.includes('https://beatapi.io/zh/minimax-h3-api'),
+  'Chinese README must link to https://beatapi.io/zh/minimax-h3-api'
+);
+
+// Verify 3-column HTML visual card grids and case detail pages
+const cardPattern =
+  /<td width="33%" valign="top">\s*<a href="\.\/prompts\/cases\/([a-z0-9-]+)\.md">/g;
+const enCardSlugs = [...readme.matchAll(cardPattern)].map((match) => match[1]);
+const zhCardSlugs = [...chineseReadme.matchAll(cardPattern)].map((match) => match[1]);
+
+assert.equal(
+  enCardSlugs.length,
+  expectedFeatured,
+  `README 3-column visual grid should contain exactly ${expectedFeatured} featured cards`
+);
+assert.equal(
+  zhCardSlugs.length,
+  expectedFeatured,
+  `Chinese README 3-column visual grid should contain exactly ${expectedFeatured} featured cards`
+);
+assert.deepEqual(
+  zhCardSlugs,
+  enCardSlugs,
+  'Chinese README visual grid should match the English featured card set'
+);
+for (const slug of enCardSlugs) {
+  const caseSource = await readFile(
+    new URL(`../prompts/cases/${slug}.md`, import.meta.url),
+    'utf8'
+  );
+  assert.match(caseSource, /^# .+/m, `${slug}: case page missing heading`);
+  assert.ok(
+    caseSource.includes('~~~~text'),
+    `${slug}: case page missing verbatim prompt block`
+  );
+}
+
 assert.ok(
   readme.includes(`Browse all ${catalog.prompts.length} prompts`),
   'README should link to the full generated catalog'
@@ -179,4 +237,4 @@ for (const category of allowedCategories) {
   assert.match(categorySource, /^# MiniMax H3 .+ prompts/m);
 }
 
-console.log(`Validated ${catalog.prompts.length} MiniMax H3 prompts.`);
+console.log(`Validated ${catalog.prompts.length} MiniMax H3 prompts and ${enCardSlugs.length} featured visual cards.`);
