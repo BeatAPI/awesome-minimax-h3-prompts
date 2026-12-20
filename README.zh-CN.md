@@ -336,3 +336,10 @@ MIT 条款。第三方 Prompt、媒体、姓名与来源帖子仍归原权利人
 - **提示词画廊与现网基线：** [BeatAPI/awesome-seedance-2-6-prompts](https://github.com/BeatAPI/awesome-seedance-2-6-prompts) — Seedance 2.6 实测案例 + Seedance 2.5 / HappyWan 现网基线
 - **API 起步包与 PyPI CLI：** [BeatAPI/seedance-2-6-api](https://github.com/BeatAPI/seedance-2-6-api) — Day-1 探测工具（`beatapi-seedance-2-6`）与 Python / Node.js / TypeScript / cURL 示例
 - **MCP 服务器与 n8n 节点：** [BeatAPI/seedance-2-6-mcp](https://github.com/BeatAPI/seedance-2-6-mcp) · [BeatAPI/n8n-nodes-seedance-2-6](https://github.com/BeatAPI/n8n-nodes-seedance-2-6)
+
+## BeatAPI 现已上线：Midjourney V9 API
+
+- **Midjourney V9 API（LIVE on BeatAPI）：** [beatapi.io/midjourney-api](https://beatapi.io/midjourney-api) — **`$0.085` / 4 张图（standard & HD）· `$0.10` / 4K（1 张图 ~6K）· 无需 Discord · 按量计费（Pay-as-you-go）· 失败任务 100% 自动退款**
+- **官网可视化提示词画廊：** [beatapi.io/midjourney-v9-prompts](https://beatapi.io/midjourney-v9-prompts) — Midjourney V9 精选视觉案例与可复制提示词
+- **开源提示词画廊仓库：** [BeatAPI/awesome-midjourney-v9-prompts](https://github.com/BeatAPI/awesome-midjourney-v9-prompts) — Midjourney V9 开源提示词库与 API 接入示例
+
