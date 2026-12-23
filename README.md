@@ -286,3 +286,5 @@ prompts, media, names, and source posts retain their original rights.
 - **Midjourney V9 API (LIVE on BeatAPI):** [beatapi.io/midjourney-api](https://beatapi.io/midjourney-api) — **`$0.085` / 4 images (standard & HD) · `$0.10` / 4K (1 image ~6K) · No Discord required · Pay-as-you-go · 100% failed-task refund**
 - **Interactive Prompt Gallery:** [beatapi.io/midjourney-v9-prompts](https://beatapi.io/midjourney-v9-prompts) — visual Midjourney V9 showcases & copyable prompts on BeatAPI
 - **Open-Source Prompt Repo:** [BeatAPI/awesome-midjourney-v9-prompts](https://github.com/BeatAPI/awesome-midjourney-v9-prompts) — Midjourney V9 curated prompt gallery & API integration examples
+
+[Google Flow API alternative (Veo 3.1)](https://beatapi.io/veo-3.1-api) · [Compare workflows](https://beatapi.io/blog/google-flow-api)
