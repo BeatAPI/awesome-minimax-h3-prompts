@@ -11,7 +11,7 @@ Curated MiniMax H3 video prompts with WebM examples and creator attribution, by 
 **[Live Prompt Gallery](https://beatapi.io/minimax-h3-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-minimax-h3-prompts)** ·
 **[Use MiniMax H3 API](https://beatapi.io/minimax-h3-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-minimax-h3-prompts)** ·
 **[Pricing](https://beatapi.io/pricing?utm_source=github&utm_medium=readme&utm_campaign=awesome-minimax-h3-prompts)** ·
-**[API Docs](https://docs.beatapi.io/quick-guide?utm_source=github&utm_medium=readme&utm_campaign=awesome-minimax-h3-prompts)** ·
+**[API Docs](https://beatapi.io/docs/quick-guide?utm_source=github&utm_medium=readme&utm_campaign=awesome-minimax-h3-prompts)** ·
 **[简体中文](./README.zh-CN.md)** ·
 **[Browse all 550 prompts](./prompts/README.md)** ·
 **[RapidAPI](https://rapidapi.com/kh844257437/api/minimax-h3-api-ai-text-image-to-video-generator-1080p)**
@@ -262,21 +262,21 @@ prompts, media, names, and source posts retain their original rights.
 
 ## LIVE Now on BeatAPI: Claude Opus 5.6 & Sonnet 5.6 (65% Off)
 
-- **Official API Page:** [BeatAPI Claude Opus 5.6 API](https://beatapi.io/claude-opus-5-6-api) — LIVE `claude-opus-5-6` (`$1.40/$7.00` per 1M, Cached `$0.07`, 1M context) & `claude-sonnet-5-6` (`$0.70/$3.50`, 65% off Anthropic official · [Claude Messages API Docs](https://docs.beatapi.io/api-reference/text-api/claude-messages))
+- **Official API Page:** [BeatAPI Claude Opus 5.6 API](https://beatapi.io/claude-opus-5-6-api) — LIVE `claude-opus-5-6` (`$1.40/$7.00` per 1M, Cached `$0.07`, 1M context) & `claude-sonnet-5-6` (`$0.70/$3.50`, 65% off Anthropic official · [Claude Messages API Docs](https://beatapi.io/docs/api-reference/text-api/claude-messages))
 - **Interactive Web Gallery:** [BeatAPI Claude Opus 5.6 Prompts](https://beatapi.io/claude-opus-5-6-prompts) — visual pure-code & WebGPU showcases on BeatAPI
 - **Open-Source Video & Code Repo:** [BeatAPI/awesome-opus-5-6-videos](https://github.com/BeatAPI/awesome-opus-5-6-videos) — 102 curated Claude Opus 5.6 WebGPU, Three.js & SVG demos
 - **API Starter Kit, MCP & n8n:** [BeatAPI/claude-opus-5-6-api](https://github.com/BeatAPI/claude-opus-5-6-api) · [BeatAPI/claude-opus-5-6-mcp](https://github.com/BeatAPI/claude-opus-5-6-mcp) · [BeatAPI/n8n-nodes-claude-opus-5-6](https://github.com/BeatAPI/n8n-nodes-claude-opus-5-6)
 
 ## Live Now on BeatAPI: Muse Video 2 ($0.01/s) & Muse Image 2 ($0.008/img)
 
-- **Muse Video 2 API ($0.01/s · 87.5% off Meta official):** [beatapi.io/muse-video-2-api](https://beatapi.io/muse-video-2-api) ([API Docs](https://docs.beatapi.io/api-reference/video-api/muse-video-2)) — 4–30s 720p with native synced audio & up to 10 `reference_images`
-- **Muse Image 2 API ($0.008/img flat):** [beatapi.io/muse-image-2-api](https://beatapi.io/muse-image-2-api) ([API Docs](https://docs.beatapi.io/api-reference/image-api/muse-image-2)) — high-res generation & multi-turn editing via `images`
+- **Muse Video 2 API ($0.01/s · 87.5% off Meta official):** [beatapi.io/muse-video-2-api](https://beatapi.io/muse-video-2-api) ([API Docs](https://beatapi.io/docs/api-reference/video-api/muse-video-2)) — 4–30s 720p with native synced audio & up to 10 `reference_images`
+- **Muse Image 2 API ($0.008/img flat):** [beatapi.io/muse-image-2-api](https://beatapi.io/muse-image-2-api) ([API Docs](https://beatapi.io/docs/api-reference/image-api/muse-image-2)) — high-res generation & multi-turn editing via `images`
 - **Prompt Gallery & Starter Kit:** [BeatAPI/awesome-muse-video-2-prompts](https://github.com/BeatAPI/awesome-muse-video-2-prompts) · [BeatAPI/muse-video-2-api](https://github.com/BeatAPI/muse-video-2-api)
 - **ComfyUI Custom Nodes:** [BeatAPI/comfyui-muse-video-2](https://github.com/BeatAPI/comfyui-muse-video-2) — Muse Image 2 -> Muse Video 2 multi-reference workflows
 
 ## LIVE Now on BeatAPI: Seedance 2.6 & Seedance 2.6 Flash
 
-- **Official API Page:** [BeatAPI Seedance 2.6 API](https://beatapi.io/seedance-2.6-api) — BytePlus ModelArk specs confirmed (Flagship: 4–30s, 720p/1080p/native 4K, up to 50 refs, Video Edit & Extend; Flash: 4–30s, 720p/1080p, up to 20 refs; LIVE now (20% off launch pricing) · [API Docs](https://docs.beatapi.io/api-reference/video-api/seedance-2-6))
+- **Official API Page:** [BeatAPI Seedance 2.6 API](https://beatapi.io/seedance-2.6-api) — BytePlus ModelArk specs confirmed (Flagship: 4–30s, 720p/1080p/native 4K, up to 50 refs, Video Edit & Extend; Flash: 4–30s, 720p/1080p, up to 20 refs; LIVE now (20% off launch pricing) · [API Docs](https://beatapi.io/docs/api-reference/video-api/seedance-2-6))
 - **Prompt Gallery & Live Baselines:** [BeatAPI/awesome-seedance-2-6-prompts](https://github.com/BeatAPI/awesome-seedance-2-6-prompts) — real Seedance 2.6 showcases + Seedance 2.5 & HappyWan live baselines
 - **API Starter Kit & PyPI CLI:** [BeatAPI/seedance-2-6-api](https://github.com/BeatAPI/seedance-2-6-api) — Day-1 availability probe (`beatapi-seedance-2-6`) + Python / Node.js / TypeScript / cURL starters
 - **MCP Server & n8n Node:** [BeatAPI/seedance-2-6-mcp](https://github.com/BeatAPI/seedance-2-6-mcp) · [BeatAPI/n8n-nodes-seedance-2-6](https://github.com/BeatAPI/n8n-nodes-seedance-2-6)
