@@ -318,9 +318,9 @@ MIT 条款。第三方 Prompt、媒体、姓名与来源帖子仍归原权利人
 
 ## 现已上线 BeatAPI：Claude Opus 5.6 与 Sonnet 5.6（立省 65%）
 
-- **官方 API 页面：** [BeatAPI Claude Opus 5.6 API](https://beatapi.io/claude-opus-5-6-api) — 已上线 `claude-opus-5-6`（`$1.40/$7.00` per 1M、缓存读 `$0.07`、1M 上下文）与 `claude-sonnet-5-6`（`$0.70/$3.50`、较官价立省 65% · [Claude Messages API 文档](https://beatapi.io/docs/api-reference/text-api/claude-messages)）
-- **官网交互式画廊：** [BeatAPI Claude Opus 5.6 Prompts](https://beatapi.io/claude-opus-5-6-prompts) — 可视化纯代码与 WebGPU 精选案例
-- **开源视频与代码画廊：** [BeatAPI/awesome-opus-5-6-videos](https://github.com/BeatAPI/awesome-opus-5-6-videos) — 102 条精选 Claude Opus 5.6 WebGPU、Three.js 与 SVG 演示
+- **官方 API 页面：** [BeatAPI Claude Opus 5.6 API](https://beatapi.io/claude-opus-5-6-api) — 已上线 `claude-opus-5-6`（`$1.40/$7.00` per 1M、缓存读 `$0.07`、1M 上下文）与 `claude-sonnet-5-6`（`$0.70/$3.50`、较官价立省 65%）
+- **官网交互式画廊：** [BeatAPI Claude Opus 5.6 Prompts](https://beatapi.io/claude-opus-5-6-prompts) — 可视化纯代码与 WebGPU 精选案例 · [Claude Messages API 文档](https://beatapi.io/docs/api-reference/text-api/claude-messages)
+- **开源视频与代码画廊：** [BeatAPI/awesome-opus-5-6-videos](https://github.com/BeatAPI/awesome-opus-5-6-videos) — 201 条 Claude Opus 5.6 精选案例，含 WebGPU、Three.js 与 SVG 演示
 - **API 起步包、MCP 与 n8n：** [BeatAPI/claude-opus-5-6-api](https://github.com/BeatAPI/claude-opus-5-6-api) · [BeatAPI/claude-opus-5-6-mcp](https://github.com/BeatAPI/claude-opus-5-6-mcp) · [BeatAPI/n8n-nodes-claude-opus-5-6](https://github.com/BeatAPI/n8n-nodes-claude-opus-5-6)
 
 ## 现已上线 BeatAPI：Muse Video 2（$0.01/秒）与 Muse Image 2（$0.008/张）
