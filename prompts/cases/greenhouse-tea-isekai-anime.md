@@ -75,6 +75,6 @@ image1の細く淡い青灰色と暖灰色の線、透明感のある二層以�
 
 ## Run MiniMax H3 on BeatAPI
 
-- **[Live Interactive Prompt Gallery](https://beatapi.io/minimax-h3-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-minimax-h3-prompts)** — browse and filter MiniMax H3 showcases on the web ([中文画廊](https://beatapi.io/zh/minimax-h3-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-minimax-h3-prompts))
-- **[Use MiniMax H3 API](https://beatapi.io/minimax-h3-api?utm_source=github&utm_medium=case&utm_campaign=awesome-minimax-h3-prompts)** — unified API access, model docs, and live pricing ([中文 API 页](https://beatapi.io/zh/minimax-h3-api?utm_source=github&utm_medium=case&utm_campaign=awesome-minimax-h3-prompts))
-- **[Pricing](https://beatapi.io/pricing?utm_source=github&utm_medium=case&utm_campaign=awesome-minimax-h3-prompts)** · **[API Docs](https://beatapi.io/docs/quick-guide?utm_source=github&utm_medium=case&utm_campaign=awesome-minimax-h3-prompts)**
+- **[Live Interactive Prompt Gallery](https://beatapi.io/minimax-h3-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-minimax-h3-prompts)** — browse and filter MiniMax H3 showcases on the web ([中文画廊](https://beatapi.io/zh/minimax-h3-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-minimax-h3-prompts))
+- **[Use MiniMax H3 API](https://beatapi.io/minimax-h3-api?utm_source=github&utm_medium=referral&utm_campaign=awesome-minimax-h3-prompts)** — unified API access, model docs, and live pricing ([中文 API 页](https://beatapi.io/zh/minimax-h3-api?utm_source=github&utm_medium=referral&utm_campaign=awesome-minimax-h3-prompts))
+- **[Pricing](https://beatapi.io/pricing?utm_source=github&utm_medium=referral&utm_campaign=awesome-minimax-h3-prompts)** · **[API Docs](https://beatapi.io/docs/quick-guide?utm_source=github&utm_medium=referral&utm_campaign=awesome-minimax-h3-prompts)**
