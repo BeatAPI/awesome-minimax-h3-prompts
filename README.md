@@ -292,3 +292,5 @@ prompts, media, names, and source posts retain their original rights.
 [MAGI-2.5 API preview](https://beatapi.io/magi-2-5-api) · [Creator examples and viewing notes](https://github.com/BeatAPI/awesome-magi-2-5-prompts)
 
 [Qwen-Image-3.5 prompt studies](https://github.com/BeatAPI/awesome-qwen-image-3-5-prompts) · [BeatAPI’s current Qwen-Image-2.1 comparison workflow](https://beatapi.io/qwen-image-2-1-api)
+
+[Grok 5 API & Playable Games Gallery](https://github.com/BeatAPI/awesome-grok-5-prompts) · [Grok 5 API](https://beatapi.io/grok-5-api) · [Grok 5 Prompts](https://beatapi.io/grok-5-prompts)
